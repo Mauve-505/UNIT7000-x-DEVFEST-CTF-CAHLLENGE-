@@ -6,7 +6,7 @@ Write-ups for the UNIT7000 × DevFest CTF, organized into one folder per categor
 
 - [Command Injection](command-injection/) — 1 challenge
 - [Cryptography](cryptography/) — 1 challenge
-- [Forensics](forensics/) — 1 challenge
+- [Network Forensics](forensics/) — 1 challenge
 - [Misc](misc/) — 2 challenges
 - [OSINT](osint/) — 4 challenges
 - [Steganography](steganography/) — 1 challenge
@@ -29,7 +29,7 @@ Write-ups for the UNIT7000 × DevFest CTF, organized into one folder per categor
 | 11 | [Shield Metadata](steganography/11-shield-metadata.md) | Steganography | `U7{metadata_tells_all_1160d7d9ac}` |
 | 12 | [To Print or Not to Print](misc/12-to-print-or-not-to-print.md) | Misc / Esoteric Programming | `U7{4ll_th3_w0rld5_4_st4g3}` |
 | 13 | [HEXtravaganza](misc/13-hextravaganza.md) | Misc | `U7{f4k3_3ncrypt10n_1s_n0t_r34l}` |
-| 14 | [Whispers in the Wire](forensics/14-whispers-in-the-wire.md) | Forensics | `U7{dn5_15_n0t_ju5t_f0r_n4m35}` |
+| 14 | [Whispers in the Wire](forensics/14-whispers-in-the-wire.md) | Network Forensics | `U7{dn5_15_n0t_ju5t_f0r_n4m35}` |
 
 ## Solver scripts
 

@@ -6,7 +6,15 @@
 
 ### Reconnaissance
 
-Gatekeeper was a diagnostics console accessible through port 1337. I connected to it using Netcat:
+Before accessing the challenge, I connected to the CTF VPN using OpenVPN in WSL. I used the provided `.ovpn` configuration file:
+
+```bash
+sudo openvpn --config unit7000-Main-Platform-1-MaUv3d-udp.ovpn
+```
+
+I kept this terminal running to maintain the VPN connection. Then, I opened another WSL terminal tab to run commands without interrupting the VPN.
+
+Gatekeeper was a diagnostics console accessible through port 1337. From the second terminal, I connected to it using Netcat:
 
 ```bash
 nc 172.30.0.2 1337
@@ -44,6 +52,8 @@ This returned the contents of `flag.txt`.
 
 ### Tools Used
 
+- WSL (Ubuntu)
+- OpenVPN
 - Netcat
 - Terminal
 

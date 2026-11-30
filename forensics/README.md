@@ -1,6 +1,6 @@
-# Forensics
+# Network Forensics
 
-UNIT7000 DevFest CTF write-ups in the **Forensics** category.
+UNIT7000 DevFest CTF write-ups in the **Network Forensics** category.
 
 | # | Challenge | Flag |
 |---|-----------|------|
